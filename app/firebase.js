@@ -1,16 +1,8 @@
 import { initializeApp } from "firebase/app";
 
-import {
-  getAuth
-} from "firebase/auth";
+import { getAuth } from "firebase/auth";
 
-import {
-  getFirestore
-} from "firebase/firestore";
-
-import {
-  getStorage
-} from "firebase/storage";
+import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
 
@@ -26,7 +18,7 @@ const firebaseConfig = {
 
   appId: "1:958962891044:web:01cde7c99b00a407729bb1",
 
-  measurementId: "G-61FW1NQVVH"
+  measurementId: "G-61FW1NQVVH",
 
 };
 
@@ -35,5 +27,3 @@ const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 
 export const db = getFirestore(app);
-
-export const storage = getStorage(app);
